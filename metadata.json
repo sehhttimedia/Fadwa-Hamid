@@ -1,0 +1,6 @@
+{
+  "name": "Fadwa Hamid | DXN Wellness & Leadership",
+  "description": "الموقع الرسمي والملف التعريفي لمدام فدوى حامد — مستشارة الصحة والجمال الطبيعي وقائدة فريق DXN في سلطنة عُمان والخليج.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
