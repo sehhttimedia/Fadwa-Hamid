@@ -67,9 +67,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   const [parallax, setParallax] = useState({ x: 0, y: 0 });
   const [logoError, setLogoError] = useState(false);
 
-  const consumers = useCountUp(50000);
-  const years = useCountUp(10);
-  const partners = useCountUp(15000);
+  const consumers = useCountUp(500);
+  const years = useCountUp(2);
+  const partners = useCountUp(150);
 
   const lingzhiCoffee =
     DXN_PRODUCTS.find((p) => p.id === 'lingzhi-black-coffee') ?? DXN_PRODUCTS[6];
@@ -359,7 +359,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 <Award className="h-8 w-8 shrink-0 stroke-[1.5] text-[#C89B4B]" />
                 <div>
                   <p className="font-display-ar text-lg font-extrabold text-[#3D0E40] sm:text-xl">
-                    مرتبة قيادية عليا
+                    مستشارة عافية معتمدة
                   </p>
                   <p className="text-xs font-medium text-[#6E5671]">في شركة DXN</p>
                 </div>
@@ -393,9 +393,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                     dir="ltr"
                     className="font-display-ar text-right text-xl font-extrabold text-[#3D0E40] tabular-nums sm:text-2xl"
                   >
-                    +{years.value}
+                    {years.value}
                   </p>
-                  <p className="text-xs font-medium text-[#6E5671]">سنوات خبرة ريادية</p>
+                  <p className="text-xs font-medium text-[#6E5671]">سنتان خبرة عملية</p>
                 </div>
               </div>
 
